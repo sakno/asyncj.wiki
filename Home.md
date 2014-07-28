@@ -9,7 +9,7 @@ I choose the Akka Framework in conjuction with Scala libraries as opponents for 
 The benchmark source code located [here](https://github.com/sakno/asyncj/blob/master/src/test/java/org/asyncj/ComparisonBenchmarkWithScala.java#L24). Pipelining test is a good benchmark that demonstrates overhead on Future instantiation, internal processing inside of Future implementation and cascade Futures pipelining. The result of this benchmark you can see on the following image:
 [[/images/akka-pipelining-benchmark.jpg]]
 
-Summary, AsyncJ is fastest than Akka/Scala on 28.58%. 
+Summary, AsyncJ is faster than Akka/Scala on 28.58%. 
 
 Configuration of computer on which this benchmark was executed:
 ```
