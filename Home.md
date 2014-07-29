@@ -1,6 +1,18 @@
-AsyncJ is a small library that provides implementation of Future pattern with pipelining, Active Object pattern and set of primitives for asynchronous programming.
+AsyncJ utilizes the power of Java 8 lambda expressions to simplify asynchronous programming. Architecturally, AsyncJ consists of the following core components:
 
-## Programming Guide
+1. [Task Scheduler](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/TaskScheduler.java) is an extended version of [ExecutorService](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutorService.html) interface used for submitting asynchronous tasks. Priority-based task scheduling is supported by [PriorityTaskScheduler](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/PriorityTaskScheduler.java) interface.
+1. [Asynchronous result](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AsyncResult.java) is extended version of [Future](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html) interface that supports pipelining and other routines for communication with asynchronous computation.
+
+As you can see, AsyncJ Framework represents an extension of [Java Concurrent Utilities](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html). Therefore, it is very easy to use AsyncJ in your code.
+
+Additionally, AsyncJ provides the following advanced reusable components:
+
+1. [AsyncUtils](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AsyncUtils.java) class with set of static methods implementing core asynchronous computation algorithms (such as reduce and mapReduce) and utility methods for asynchronous programming.
+1. [AbstractAsyncResourceAccess](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AbstractAsyncResourceAccess.java) class that may be used as a wrapper for synchronous data structures, such as _HashMap_, _ArrayList_ and etc.
+
+[org.asyncj.impl](https://github.com/sakno/asyncj/tree/master/src/main/java/org/asyncj/impl) package provides default implementations of _TaskScheduler_, _AsyncResult_, _PriorityTaskScheduler_. The default task scheduler (with or without priorities) implementation based on [ThreadPoolExecutor](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html) class from Java class library.
+
+## Quick Guide
 
 
 ## Performance
