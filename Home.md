@@ -1,5 +1,7 @@
-AsyncJ Framework
-====
+AsyncJ is a small library that provides implementation of Future pattern with pipelining, Active Object pattern and set of primitives for asynchronous programming.
+
+## Programming Guide
+
 
 ## Performance
 I choose the Akka Framework in conjuction with Scala libraries as opponents for AsyncJ in the benchmarks.
