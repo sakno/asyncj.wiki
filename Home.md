@@ -1,6 +1,6 @@
 AsyncJ utilizes the power of Java 8 lambda expressions to simplify asynchronous programming. Architecturally, AsyncJ consists of the following core components:
 
-1. [Task Scheduler](../blob/master/core/src/main/java/asyncj/TaskScheduler.java) is an extended version of [ExecutorService](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutorService.html) interface used for submitting asynchronous tasks. Priority-based task scheduling is supported by [PriorityTaskScheduler](../asyncj/blob/master/core/src/main/java/asyncj/PriorityTaskScheduler.java) interface.
+1. [Task Scheduler](../blob/master/core/src/main/java/asyncj/TaskScheduler.java) is an extended version of [ExecutorService](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutorService.html) interface used for submitting asynchronous tasks. Priority-based task scheduling is supported by [PriorityTaskScheduler](../blob/master/core/src/main/java/asyncj/PriorityTaskScheduler.java) interface.
 1. [Asynchronous result](../blob/master/core/src/main/java/asyncj/AsyncResult.java) is extended version of [Future](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html) interface that supports pipelining and other routines for communication with asynchronous computation.
 
 As you can see, AsyncJ Framework represents an extension of [Java Concurrent Utilities](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html). Therefore, it is very easy to use AsyncJ in your code.
