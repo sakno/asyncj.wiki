@@ -1,7 +1,7 @@
 AsyncJ utilizes the power of Java 8 lambda expressions to simplify asynchronous programming. Architecturally, AsyncJ consists of the following core components:
 
-1. [Task Scheduler](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/TaskScheduler.java) is an extended version of [ExecutorService](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutorService.html) interface used for submitting asynchronous tasks. Priority-based task scheduling is supported by [PriorityTaskScheduler](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/PriorityTaskScheduler.java) interface.
-1. [Asynchronous result](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AsyncResult.java) is extended version of [Future](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html) interface that supports pipelining and other routines for communication with asynchronous computation.
+1. [Task Scheduler](../blob/master/src/main/java/org/asyncj/TaskScheduler.java) is an extended version of [ExecutorService](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ExecutorService.html) interface used for submitting asynchronous tasks. Priority-based task scheduling is supported by [PriorityTaskScheduler](../asyncj/blob/master/src/main/java/org/asyncj/PriorityTaskScheduler.java) interface.
+1. [Asynchronous result](../blob/master/src/main/java/org/asyncj/AsyncResult.java) is extended version of [Future](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html) interface that supports pipelining and other routines for communication with asynchronous computation.
 
 As you can see, AsyncJ Framework represents an extension of [Java Concurrent Utilities](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/package-summary.html). Therefore, it is very easy to use AsyncJ in your code.
 
@@ -10,7 +10,7 @@ Additionally, AsyncJ provides the following advanced reusable components:
 1. [AsyncUtils](../blob/master/src/main/java/asyncj/AsyncUtils.java) class with set of static methods implementing core asynchronous computation algorithms (such as reduce and mapReduce) and utility methods for asynchronous programming.
 1. [AbstractAsyncResourceAccess](../blob/master/src/main/java/org/asyncj/AbstractAsyncResourceAccess.java) class that may be used as a wrapper for synchronous data structures, such as _HashMap_, _ArrayList_ and etc.
 
-[org.asyncj.impl](https://github.com/sakno/asyncj/tree/master/src/main/java/org/asyncj/impl) package provides default implementations of _TaskScheduler_, _AsyncResult_, _PriorityTaskScheduler_. The default task scheduler (with or without priorities) implementation based on [ThreadPoolExecutor](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html) class from Java class library.
+[org.asyncj.impl](../tree/master/src/main/java/org/asyncj/impl) package provides default implementations of _TaskScheduler_, _AsyncResult_, _PriorityTaskScheduler_. The default task scheduler (with or without priorities) implementation based on [ThreadPoolExecutor](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html) class from Java class library.
 
 ## Quick Guide
 
@@ -20,7 +20,7 @@ I choose the Akka Framework in conjuction with Scala libraries as opponents for 
 > Akka and Scala doesn't rewritten for Java 8 using lambdas, therefore, the following benchmarks are dirty
 
 ### Pipelining benchmark
-The benchmark source code is located [here](https://github.com/sakno/asyncj/blob/master/src/test/java/org/asyncj/ComparisonBenchmarkWithScala.java). Pipelining test is a good benchmark that demonstrates overhead on Future instantiation, internal processing inside of Future implementation and cascade Futures pipelining. The following image shows the benchmark result:
+The benchmark source code is located [here](../blob/master/src/test/java/org/asyncj/ComparisonBenchmarkWithScala.java). Pipelining test is a good benchmark that demonstrates overhead on Future instantiation, internal processing inside of Future implementation and cascade Futures pipelining. The following image shows the benchmark result:
 [[/images/akka-pipelining-benchmark.jpg]]
 
 Summary, AsyncJ is faster than Akka/Scala on 28.58%. 
