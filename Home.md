@@ -7,8 +7,8 @@ As you can see, AsyncJ Framework represents an extension of [Java Concurrent Uti
 
 Additionally, AsyncJ provides the following advanced reusable components:
 
-1. [AsyncUtils](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AsyncUtils.java) class with set of static methods implementing core asynchronous computation algorithms (such as reduce and mapReduce) and utility methods for asynchronous programming.
-1. [AbstractAsyncResourceAccess](https://github.com/sakno/asyncj/blob/master/src/main/java/org/asyncj/AbstractAsyncResourceAccess.java) class that may be used as a wrapper for synchronous data structures, such as _HashMap_, _ArrayList_ and etc.
+1. [AsyncUtils](../blob/master/src/main/java/asyncj/AsyncUtils.java) class with set of static methods implementing core asynchronous computation algorithms (such as reduce and mapReduce) and utility methods for asynchronous programming.
+1. [AbstractAsyncResourceAccess](../blob/master/src/main/java/org/asyncj/AbstractAsyncResourceAccess.java) class that may be used as a wrapper for synchronous data structures, such as _HashMap_, _ArrayList_ and etc.
 
 [org.asyncj.impl](https://github.com/sakno/asyncj/tree/master/src/main/java/org/asyncj/impl) package provides default implementations of _TaskScheduler_, _AsyncResult_, _PriorityTaskScheduler_. The default task scheduler (with or without priorities) implementation based on [ThreadPoolExecutor](http://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ThreadPoolExecutor.html) class from Java class library.
 
