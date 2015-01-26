@@ -47,3 +47,6 @@ public final class SimpleServiceImpl extends ActiveObject {
     }
 }
 ```
+
+Alternatives:
+* [Vert.x](http://vertx.io/) - [Netty](http://netty.io/)-based framework for the JVM that's designed for modern mobile, web, and enterprise applications.
