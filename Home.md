@@ -68,3 +68,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.5-b02, mixed mode)
 ```
 
 You can see benchmark data in `scala-akka-benchmark.ods` (LibreOffice Calc format) file at root of the repository.
+
+## Extensions
+AsyncJ Framework enables asynchronous programming in other Java technologies:
+* [[JAX-RS Extensions]]
